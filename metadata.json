@@ -1,0 +1,6 @@
+{
+  "name": "Lenden",
+  "description": "An AI-powered minimalist money manager that tracks BDT expenses manually and via receipt screenshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
